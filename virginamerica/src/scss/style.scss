@@ -1,460 +1,411 @@
 @import "modules/colors";
 
 * {
-	margin: 0;
-	padding: 0;
+  margin: 0;
+  padding: 0;
 }
 
 a {
-	text-decoration: none;
+  text-decoration: none;
 }
 
 body, html {
-	font-family: "Gotham 7r", "Gotham A", "Gotham B", Arial, sans-serif;
-	font-size: 20px;
-	line-height: 1.5;
-	background-color: red;
-	width: 100%;
-	height: 100%;
+  width: 100%;
+  height: 100%;
+  font-family: "Gotham 7r", "Gotham A", "Gotham B", Arial, sans-serif;
+  font-size: 20px;
+  line-height: 1.5;
+  background-color: red;
 }
 
 .page {
-	position: absolute;
-	top: -55px;
-	width: 100%;
-	height: 100%;
-	// margin: 0 auto;
-	// margin-top: 90px;
-	// max-width: 1180px;
-	// text-align: center;
+  position: absolute;
+  top: -55px;
+  width: 100%;
+  height: 100%;
 }
 
 .page-content {
-	position: relative;
-	width: 90%;
-	// height: 100%;
-	margin: 0 auto;
-	// margin-top: 90px;
-	max-width: 1180px;
-	text-align: center;
+  position: relative;
+  width: 90%;
+  max-width: 1180px;
+  margin: 0 auto;
+  text-align: center;
 }
 
 .page-content-title {
-	font-size: 48px;
-	font-weight: 600;
-	letter-spacing: -2px;
-	font-weight: 500;
-	color: $color-SolidWhite;
+  font-size: 48px;
+  font-weight: 500;
+  letter-spacing: -2px;
 }
 
 .page-content-subtitle {
-	font-size: 31px;
-	font-weight: 100;
-	letter-spacing: -1px;
-	text-align:center;
-	color: $color-SolidWhite;
+  font-size: 31px;
+  font-weight: 100;
+  letter-spacing: -1px;
 }
 
 .page-content-text {
-	font-size: 22px;
-	letter-spacing: -1px;
-	margin-top: 20px;
-	margin-bottom: 30px;
-	padding: 0 40px;
-	font-weight: lighter;
-	color: $color-SolidWhite;
+  margin-top: 20px;
+  margin-bottom: 30px;
+  padding: 0 40px;
+  font-size: 22px;
+  font-weight: lighter;
+  letter-spacing: -1px;
 }
 
 .page-content-text--alternative {
-	letter-spacing: -0.5px;
-	padding: 0 100px;
-	color: $color-MidNigthBlue;
-}
-
-.page-content-text-small-alt {
-	font-size: 13px;
-	font-weight: 400;
-	color: $color-Cyan;
-	padding: 0 30px;
+  padding: 0 100px;
+  letter-spacing: -.5px;
+  color: $color-MidNigthBlue;
 }
 
 .page-content-text-small {
-	font-size: 13px;
-	font-weight: 400;
+  font-size: 13px;
+  font-weight: 400;
 }
 
-.page-content-text--alternative-large {
-	@extend .page-content-text--alternative;
-	padding: 0;
-	margin-top: 20px;
-	margin-bottom: 40px;
+.page-content-text-small-alt {
+  padding: 0 30px;
+  font-size: 13px;
+  font-weight: 400;
+  color: $color-Cyan;
 }
 
 .page-content-title--alternative {
-	@extend .page-content-title;
-	color: $color-MineShaft;
+  color: $color-MineShaft;
+
+  @extend .page-content-title;
 }
 
+.page-content-text--alternative-large {
+  margin-top: 20px;
+  margin-bottom: 40px;
+  padding: 0;
+
+  @extend .page-content-text--alternative;
+}
+
+
 .next-wrapper {
-	text-align: center;
-	height: 60px;
+  height: 60px;
+  text-align: center;
 }
 
 .next {
-	display: inline-block;
-	position: relative;
-	top: -70px;
-	transition: 0.2s all ease-in-out;
-	cursor: pointer;
+  position: relative;
+  top: -72px;
+  cursor: pointer;
+  transition: .2s all ease-in-out;
 }
 
 .next:hover {
-	top: -85px;
+  top: -85px;
 }
 
 //Page 1
 #cover {
-	background-color: $color-SolidWhite;
-	z-index: -2;
+  z-index: -1;
+  background-color: $color-SolidWhite;
 }
 
 .cover-header {
-	display: flex;
-	justify-content: space-between;
-	width: 90%;
-	margin-left: auto;
-	margin-right: auto;
-	margin-top: 50px;
-	max-width: 1100px;
+  display: flex;
+  width: 90%;
+  max-width: 1100px;
+  margin-top: 50px;
+  margin-right: auto;
+  margin-left: auto;
+
+  justify-content: space-between;
 }
 
 .cover-logo {
-	width: 160px;
-	height: 44px;
-	z-index: 2;
+  width: 160px;
+  height: 44px;
 }
 
 .cover-share {
-	position: relative;
-	width: 100px;
-	z-index: 2;
-	font-size: 16px;
+  font-size: 16px;
 
-	a {
-		color: #CCC;
-		transition: 0.2s all ease-in-out;
-	}
+  a {
+    transition: .2s all ease-in-out;
+    color: #ccc;
+  }
 
-	a:hover {
-		color: #666;
-	}
+  a:hover {
+    color: #666;
+  }
 }
 
 .cover-title {
-	text-align: center;
-	position: relative;
-	font-size: 62px;
-	font-weight: 200;
-	letter-spacing: -3px;
-	margin-top: 30px;
-	margin-bottom: 10px;
-	line-height: 50px;
-	z-index: 2;
+  margin-top: 30px;
+  margin-bottom: 10px;
+  font-size: 62px;
+  font-weight: 200;
+  line-height: .8;
+  text-align: center;
+  letter-spacing: -3px;
 }
 
 .cover-description {
-	text-align: center;
-	position: relative;
-	font-size: 42px;
-	font-weight: 900;
-	line-height: 50px;
-	margin-bottom: 8px;
-	z-index: 2;
+  margin-bottom: 8px;
+  font-size: 42px;
+  font-weight: 900;
+  line-height: .8;
+  text-align: center;
 }
 
 .cover-animation {
-	position: absolute;
-	left: 0;
-	top: 25%;
-	height: 100%;
-	max-height: 700px;
-	width: 110%;
-	// z-index: 1;
-}
-
-.cover-animation {
-	z-index: -1;
+  position: absolute;
+  top: 25%;
+  width: 110%;
+  height: 100%;
+  max-height: 700px;
 }
 
 //Page 2
 .page-intro {
-	background-color: $color-Affair;
-}
-
-.page-intro-img {
-	display: block;
-	width: 60%;
-	margin: 0 auto;
-	margin-top: 60px;
-	max-width: 890px;
-}
-
-.page-intro-text {
-	color: $color-SolidWhite;
-	letter-spacing: -0.5px;
-	margin-top: 55px;
-	margin-bottom: 30px;
-
+  color: $color-SolidWhite;
+  background-color: $color-Affair;
 }
 
 .page-intro .next path {
-	fill: $color-Affair;
+  fill: $color-Affair;
+}
+
+.page-intro-img {
+  display: block;
+  width: 60%;
+  max-width: 890px;
+  margin: 0 auto;
+  margin-top: 60px;
+}
+
+.page-intro-text {
+  margin-top: 55px;
+  margin-bottom: 30px;
+  letter-spacing: -.5px;
+  color: $color-SolidWhite;
 }
 
 //Page 3
 .page-howto {
-	background-color: $color-DogerBlue;
-
-	&-content {
-		display: flex;
-		height: 100vh;
-		margin-top: 140px;
-
-		.left-column {
-			width: 50%;
-			padding-left: 40px;
-			padding-right: 100px;
-
-			img {
-				position: relative;
-				margin: 40px auto;
-			}
-		}
-
-		.right-column {
-			border-left: 1px solid $color-Denim;
-			width: 50%;
-			padding-left: 100px;
-			padding-right: 40px;
-
-			img {
-				position: relative;
-				margin: 40px auto;
-				width: 38%;
-			}
-		}
-
-	}
+  color: $color-SolidWhite;
+  background-color: $color-DogerBlue;
 }
 
 .page-howto .next path {
-	fill: $color-DogerBlue;
+  fill: $color-DogerBlue;
+}
+
+.page-howto-content {
+  display: flex;
+  // height: 100vh;
+  margin-top: 40px;
+
+  .left-column {
+    width: 50%;
+    padding-right: 100px;
+    padding-left: 40px;
+
+    img {
+      margin: 40px auto;
+    }
+  }
+
+  .right-column {
+    width: 50%;
+    padding-right: 40px;
+    padding-left: 100px;
+    border-left: 1px solid $color-Denim;
+
+    img {
+      width: 38%;
+      margin: 40px auto;
+    }
+  }
 }
 
 //Page 4
 .page-booking {
-	background-color: $color-Affair;
-}
-
-.page-booking-img {
-	display: block;
-	width: 75%;
-	margin: 0 auto;
-	margin-top: 40px;
-	max-width: 920px;
+  color: $color-SolidWhite;
+  background-color: $color-Affair;
 }
 
 .page-booking .next path {
-	fill: $color-Affair;
+  fill: $color-Affair;
+}
+
+.page-booking-img {
+  display: block;
+  width: 75%;
+  max-width: 920px;
+  margin-top: 40px;
+  margin-right: auto;
+  margin-left: auto;
 }
 
 //Page 5
 .page-multiplatform {
-	background-color: $color-PictonBlue;
+  color: $color-SolidWhite;
+  background-color: $color-PictonBlue;
 
-	h3 {
-		margin-bottom: 60px;
-	}
+  h3 {
+    margin-bottom: 60px;
+  }
 
-	p {
-		margin-top: 60px;
-	}
-}
-
-.page-multiplatform-desktop {
-	width: 58%;
-}
-
-.page-multiplatform-tablet {
-	width: 29%;
-}
-
-.page-multiplatform-phone {
-	width: 13%;
-}
-
-.page-multiplatform-images {
-	display: flex;
-	height: 400px;
+  p {
+    margin-top: 60px;
+  }
 }
 
 .page-multiplatform .next path {
-	fill: $color-PictonBlue;
+  fill: $color-PictonBlue;
+}
+
+.page-multiplatform-desktop {
+  width: 58%;
+}
+
+.page-multiplatform-tablet {
+  width: 29%;
+}
+
+.page-multiplatform-phone {
+  width: 13%;
+}
+
+.page-multiplatform-images {
+  display: flex;
+  height: 400px;
 }
 
 //Page 6
 .page-fun-tasks {
-	background-color: $color-EasternBlue;
+  color: $color-SolidWhite;
+  background-color: $color-EasternBlue;
 
-	.image-laptop {
-		position: relative;
-		max-width: 890px;
-		max-height: 512px;
-		width: 90%;
-		height: 90%;
-		margin: 0 auto;
+  .image-laptop {
+    position: relative;
+    width: 90%;
+    max-width: 890px;
+    height: 90%;
+    max-height: 512px;
+    margin: 0 auto;
 
-		img {
-			display: block;
-			width: 100%;
-			height: 100%;
-		}
-	}
+    img {
+      display: block;
+      width: 100%;
+      height: 100%;
+    }
+  }
 
-	#slide-1, #slide-2, #slide-3, #slide-4 {
-		position: absolute;
-		top:5%;
-		left:11.8%;
-		width: 76.2%;
-		height: 83%;
+  #slide-1, #slide-2, #slide-3, #slide-4 {
+    position: absolute;
+    top: 5%;
+    left: 11.8%;
+    width: 76.2%;
+    height: 83%;
 
-		img {
-			display: block;
-			width: 100%;
-			height: 100%;
-		}
-	}
+    img {
+      display: block;
+      width: 100%;
+      height: 100%;
+    }
+  }
 }
 
 .page-fun-tasks .next path {
-	fill: $color-EasternBlue;
+  fill: $color-EasternBlue;
 }
 
 //page 7
 .page-checkin {
-	background: url('../assets/img/page6/picture-bg.jpg') center no-repeat;
-	background-size: cover;
-  // margin-top: -60px;
-	// background-image: url('../assets/img/page6/picture-bg.jpg');
-}
-
-.page-boarding {
-	background-color: $color-Gallery;
-}
-
-.page-boarding .next path {
-	fill: $color-Gallery;
-}
-
-.page-rewards {
-	background-color: $color-Affair;
-}
-
-.page-rewards .next path {
-	fill: $color-Affair;
-}
-
-.page-new-look {
-	background-color: $color-Shark;
-}
-
-.page-new-look .next path {
-	fill: $color-Shark;
-}
-
-.page-get-booking {
-	background-color: $color-Gallery;
-}
-
-.page-get-booking .next path {
-	fill: $color-Gallery;
+  background: url('../assets/img/page6/picture-bg.jpg') center no-repeat;
+  background-size: cover;
 }
 
 .checkin-overlay {
-	position:absolute;
-	background: rgba(0,0,0, 0.75) url("../assets/img/page6/picture-iphone.png") bottom center no-repeat;
-	box-sizing: border-box;
-  color: #FFF;
-  // display: none;
-  right: 2%;
+  position: absolute;
   top: 12%;
-  // height: 87%;
-  padding: 40px 40px 380px;
+  right: 2%;
+  bottom: 0;
+  box-sizing: border-box;
   width: 420px;
-	text-align: center;
-	bottom: 0;
+  padding: 40px 40px 380px;
+  text-align: center;
+  color: #fff;
+  background: rgba(0,0,0, .75) url("../assets/img/page6/picture-iphone.png") bottom center no-repeat;
 
-	img {
-		position: absolute;
-		bottom: 25px;
-		width: 175px;
-		// left: 35%;
-		left: 50%;
+  img {
+    position: absolute;
+    bottom: 25px;
+    left: 50%;
+    width: 175px;
     margin-left: -85px;
-	}
+  }
+}
+
+//page 8
+.page-boarding {
+  background-color: $color-Gallery;
+}
+
+.page-boarding .next path {
+  fill: $color-Gallery;
+}
+
+//page 9
+.page-rewards {
+  background-color: $color-Affair;
+}
+
+.page-rewards .next path {
+  fill: $color-Affair;
+}
+
+// page 10
+.page-new-look {
+  background-color: $color-Shark;
+}
+
+.page-new-look .next path {
+  fill: $color-Shark;
+}
+
+// page 11
+.page-get-booking {
+  background-color: $color-Gallery;
+}
+
+.page-get-booking .next path {
+  fill: $color-Gallery;
 }
 
 //HELPERS
 .hidden {
-	opacity: 0;
+  opacity: 0;
 }
 
 .shown {
-	opacity: 1;
+  opacity: 1;
 }
 
-// @-webkit-keyframes fadeInCenter {
-//   from {
-//     opacity: 0;
-//   }
-//
-//   to {
-//     opacity: 1;
-//   }
-// }
-//
-// @keyframes fadeInCenter {
-//   from {
-//     opacity: 0;
-// 		top: 0;
-// 		left: 0;
-//   }
-//
-//   to {
-//     opacity: 1;
-//   }
-// }
-//
-// .fadeInCenter {
-//   -webkit-animation-name: fadeInCenter;
-//   animation-name: fadeInCenter;
-// }
-
-
 @media (max-width: 700px) {
-	svg.next {
-		width: 20%;
-	}
+  svg.next {
+    width: 20%;
+  }
 
-	#cover {
-		background-color: $color-Affair;
-	}
+  #cover {
+    background-color: $color-Affair;
+  }
 
-	.cover-title {
-		font-size: 30px;
-	}
+  .cover-title {
+    font-size: 30px;
+  }
 
-	.cover-description {
-		font-size: 30px;
-	}
+  .cover-description {
+    font-size: 30px;
+  }
 }
