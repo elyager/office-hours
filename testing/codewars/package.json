@@ -1,0 +1,19 @@
+{
+  "name": "katas",
+  "version": "1.0.0",
+  "description": "katas using BDD with mocha and chai",
+  "main": "index.js",
+  "scripts": {
+    "test": "mocha src/test/index.test.js -w"
+  },
+  "keywords": [
+    "mocha",
+    "chai"
+  ],
+  "author": "@elyager",
+  "license": "ISC",
+  "devDependencies": {
+    "chai": "^3.5.0",
+    "mocha": "^2.4.5"
+  }
+}
