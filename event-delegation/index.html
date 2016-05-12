@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Event Delegation</title>
+</head>
+<style>
+  .active {
+    color: red;
+  }
+</style>
+<body>
+  <h1>Event Delegation</h1>
+  <ul id="parent-list">
+  	<li class="item active" id="post-1">Item 1</li>
+  	<li class="item" id="post-2">Item 2</li>
+  	<li class="item" id="post-3">Item 3</li>
+  	<li class="item active" id="post-4">Item 4</li>
+  	<li class="item special" id="post-5">Item 5</li>
+  	<li class="item" id="post-6">Item 6</li>
+  </ul>
+  <div id="myDiv">
+    <a href="#" class="classA">Class A</a>
+    <a href="#" class="classA">Also Class A</a>
+    <a href="#">Not a Class A</a>
+  </div>
+  <!-- <script src="main.js"></script> -->
+  <script src="delegation.js"></script>
+</body>
+</html>
