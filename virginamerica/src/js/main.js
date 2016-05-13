@@ -6,7 +6,8 @@
      animationTime: 800,
      pagination: false,
      updateURL: false,
-     afterMove: animations
+     beforeMove: turnOffAnimations,
+     afterMove: animate
   });
 
   $.get('../assets/swiffy/coverAnimation.html', function(data) {
@@ -17,38 +18,38 @@
     $('#main-container').moveDown();
   });
 
-  function animations(index) {
-    console.log(index);
-    var laptopImage = $('#laptop-image');
-    $(laptopImage).css({'opacity':'0'});
-
+  function animate(index) {
+    console.log('going into ' + index);
     switch (index) {
       case 4:
-          $(laptopImage).animate({'opacity':'1'}, 500);
+          $('#laptop-image').removeClass('hidden');
+          $('#laptop-image').addClass('animated fadeIn');
         break;
-      case 6:
-        imageGallery();
-          // $('#slide-4').animate({'opacity':'1'}, 2000);
+      case 5:
+          $('#devices').removeClass('hidden');
+          $('#devices').addClass('animated bounceInLeft');
+        break;
+      case 7:
+          $('#checkin-overlay').removeClass('hidden');
+          $('#checkin-overlay').addClass('animated fadeInUp');
         break;
     }
   }
 
-  function imageGallery(num) {
-    var i = 1;
-    $('#slide-' + num).addClass('animated fadeIn');
-    $('#slide-' + num).one('webkitAnimationEnd mozAnimationEnd MSAnimationEnd oanimationend animationend', function(){
-      // $(this).removeClass('animated fadeIn');
-      if(i < 4) {
-        imageGallery(++i);
-      }
-    });
-
-    // var i = 0;
-    // var length = $('.slide').length;
-    // for(;length > 0; length--) {
-    //   console.log($('#slide-' + length));
-    //   // $('#slide-' + length).animate({'opacity':'0'}, 500);
-    //
-    // }
+  function turnOffAnimations() {
+    switch (index) {
+      case 4:
+          $('#laptop-image').removeClass('animated fadeIn');
+          $('#laptop-image').addClass('hidden');
+        break;
+      case 5:
+          $('#devices').removeClass('animated  bounceInLeft');
+          $('#devices').addClass('hidden');
+        break;
+      case 7:
+          $('#checkin-overlay').removeClass('animated fadeInUp');
+          $('#checkin-overlay').addClass('hidden');
+        break;
+    }
   }
 })();

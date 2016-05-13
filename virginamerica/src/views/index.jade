@@ -55,7 +55,7 @@ html(lang="en")
           .page-content
             h3.page-content-title Booking that books
             h4.page-content-text Booking flights just got simpler and a cagillion times faster.
-            img(id="laptop-image" class="page-booking-img" src="assets/img/page2/laptop.png", alt="laptop")
+            img.hidden(id="laptop-image" class="page-booking-img" src="assets/img/page2/laptop.png", alt="laptop")
       section#multiplatform
         .page.page-multiplatform
           .next-wrapper
@@ -63,7 +63,7 @@ html(lang="en")
               path(fill-rule="evenodd", d='M0,132 L0,58.895706 C0,26.3685055 26.4152,0 59,0 C91.5848,0 118,26.3685055 118,58.895706 L118,132 L0,132 L0,132 L0,132 Z M47.691667,23.0674847 L59,32.8834356 L59.491667,32.8834356 L69.816667,22.5766871 L76.7,29.4478528 L59.491667,46.6257669 L58.508333,46.6257669 L41.3,29.4478528 L47.691667,23.0674847 L47.691667,23.0674847 L47.691667,23.0674847 Z')
           .page-content
             h3.page-content-title Built for wherever you are
-            .page-multiplatform-images
+            #devices.hidden.page-multiplatform-images
               img(class="page-multiplatform-desktop" src="assets/img/page4/devices-desktop.png", alt="desktop")
               img(class="page-multiplatform-tablet" src="assets/img/page4/devices-tablet.png", alt="tablet")
               img(class="page-multiplatform-phone" src="assets/img/page4/devices-phone.png", alt="phone")
@@ -93,7 +93,7 @@ html(lang="en")
                 polygon(fill='#19A3C0', points='1280,54.071 1268.864,42.934 1261.786,50 1280,68.216 1298.214,50 1291.136,42.934 	')
                 path(fill='#19A3C0', d='M0,0v19.995v60.01V100h1219.994V80.005c0-33.141,26.867-60.01,60.006-60.01s60.006,26.869,60.006,60.01V100\
                 H2560V80.005v-60.01V0H0z')
-          .checkin-overlay
+          #checkin-overlay.hidden
             h2.page-content-title
               | No-nonsense
               br
