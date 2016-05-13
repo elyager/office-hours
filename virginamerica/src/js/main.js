@@ -1,4 +1,7 @@
-(function(){
+(function($) {
+  var $laptopImage = $('#laptop-image');
+  var $devices = $('#devices');
+  var $checkinOverlay = $('#checkin-overlay');
 
   $('#main-container').onepage_scroll({
      sectionContainer: 'section',
@@ -14,6 +17,7 @@
     $('#animation-container').html(data);
   });
 
+
   $('.next path').on('click', function(){
     $('#main-container').moveDown();
   });
@@ -22,16 +26,13 @@
     console.log('going into ' + index);
     switch (index) {
       case 4:
-          $('#laptop-image').removeClass('hidden');
-          $('#laptop-image').addClass('animated fadeIn');
+          $laptopImage.removeClass('hidden').addClass('animated fadeIn');
         break;
       case 5:
-          $('#devices').removeClass('hidden');
-          $('#devices').addClass('animated bounceInLeft');
+          $devices.removeClass('hidden').addClass('animated bounceInLeft');
         break;
       case 7:
-          $('#checkin-overlay').removeClass('hidden');
-          $('#checkin-overlay').addClass('animated fadeInUp');
+          $checkinOverlay.removeClass('hidden').addClass('animated fadeInUp');
         break;
     }
   }
@@ -39,17 +40,14 @@
   function turnOffAnimations() {
     switch (index) {
       case 4:
-          $('#laptop-image').removeClass('animated fadeIn');
-          $('#laptop-image').addClass('hidden');
+          $laptopImage.removeClass('animated fadeIn').addClass('hidden');
         break;
       case 5:
-          $('#devices').removeClass('animated  bounceInLeft');
-          $('#devices').addClass('hidden');
+          $devices.removeClass('animated  bounceInLeft').addClass('hidden');
         break;
       case 7:
-          $('#checkin-overlay').removeClass('animated fadeInUp');
-          $('#checkin-overlay').addClass('hidden');
+          $checkinOverlay.removeClass('animated fadeInUp').addClass('hidden');
         break;
     }
   }
-})();
+})(jQuery);

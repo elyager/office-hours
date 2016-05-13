@@ -1,0 +1,59 @@
+.cover {
+  z-index: -1;
+  background-color: $color-SolidWhite;
+}
+
+.cover-header {
+  display: flex;
+  width: 90%;
+  max-width: 1100px;
+  margin-top: 50px;
+  margin-right: auto;
+  margin-left: auto;
+
+  justify-content: space-between;
+}
+
+.cover-logo {
+  width: 160px;
+  height: 44px;
+}
+
+.cover-share {
+  font-size: 16px;
+
+  a {
+    transition: .2s all ease-in-out;
+    color: #ccc;
+  }
+
+  a:hover {
+    color: #666;
+  }
+}
+
+.cover-title {
+  margin-top: 30px;
+  margin-bottom: 10px;
+  font-size: 62px;
+  font-weight: 200;
+  line-height: .8;
+  text-align: center;
+  letter-spacing: -3px;
+}
+
+.cover-description {
+  margin-bottom: 8px;
+  font-size: 42px;
+  font-weight: 900;
+  line-height: .8;
+  text-align: center;
+}
+
+.cover-animation {
+  position: absolute;
+  top: 25%;
+  width: 110%;
+  height: 100%;
+  max-height: 700px;
+}

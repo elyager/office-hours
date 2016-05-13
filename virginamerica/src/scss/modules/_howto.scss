@@ -1,0 +1,36 @@
+.page-howto {
+  color: $color-SolidWhite;
+  background-color: $color-DogerBlue;
+}
+
+.page-howto .next path {
+  fill: $color-DogerBlue;
+}
+
+.page-howto-content {
+  display: flex;
+  // height: 100vh;
+  margin-top: 40px;
+
+  .left-column {
+    width: 50%;
+    padding-right: 100px;
+    padding-left: 40px;
+
+    img {
+      margin: 40px auto;
+    }
+  }
+
+  .right-column {
+    width: 50%;
+    padding-right: 40px;
+    padding-left: 100px;
+    border-left: 1px solid $color-Denim;
+
+    img {
+      width: 38%;
+      margin: 40px auto;
+    }
+  }
+}

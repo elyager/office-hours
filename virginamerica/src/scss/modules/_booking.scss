@@ -1,0 +1,17 @@
+.page-booking {
+  color: $color-SolidWhite;
+  background-color: $color-Affair;
+}
+
+.page-booking .next path {
+  fill: $color-Affair;
+}
+
+.page-booking-img {
+  display: block;
+  width: 75%;
+  max-width: 920px;
+  margin-top: 40px;
+  margin-right: auto;
+  margin-left: auto;
+}

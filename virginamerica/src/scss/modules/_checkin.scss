@@ -1,0 +1,25 @@
+.page-checkin {
+  background: url('../assets/img/page6/picture-bg.jpg') center no-repeat;
+  background-size: cover;
+}
+
+#checkin-overlay {
+  position: absolute;
+  top: 12%;
+  right: 2%;
+  bottom: 12%;
+  box-sizing: border-box;
+  width: 420px;
+  padding: 40px 40px 380px;
+  text-align: center;
+  color: #fff;
+  background: rgba(0,0,0, .75) url("../assets/img/page6/picture-iphone.png") bottom center no-repeat;
+
+  img {
+    position: absolute;
+    bottom: 25px;
+    left: 50%;
+    width: 175px;
+    margin-left: -85px;
+  }
+}

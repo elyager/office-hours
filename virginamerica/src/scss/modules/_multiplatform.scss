@@ -1,0 +1,33 @@
+.page-multiplatform {
+  color: $color-SolidWhite;
+  background-color: $color-PictonBlue;
+
+  h3 {
+    margin-bottom: 60px;
+  }
+
+  p {
+    margin-top: 60px;
+  }
+}
+
+.page-multiplatform .next path {
+  fill: $color-PictonBlue;
+}
+
+.page-multiplatform-desktop {
+  width: 58%;
+}
+
+.page-multiplatform-tablet {
+  width: 29%;
+}
+
+.page-multiplatform-phone {
+  width: 13%;
+}
+
+.page-multiplatform-images {
+  display: flex;
+  height: 400px;
+}
