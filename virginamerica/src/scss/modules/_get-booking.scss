@@ -1,7 +1,71 @@
 .page-get-booking {
-  background-color: $color-Gallery;
+  background-color: $color-SolidWhite;
 }
 
 .page-get-booking .next path {
-  fill: $color-Gallery;
+  fill: $color-SolidWhite;
+}
+
+.page-get-booking h2 {
+  padding: 0 100px;
+  font-size: 100px;
+  font-weight: 100;
+  line-height: 1;
+  letter-spacing: -6px;
+  color: $color-RedOrange;
+}
+
+.page-get-booking .wrapper {
+  width: 850px;
+  height: 250px;
+  margin-top: 170px;
+  margin-right: auto;
+  margin-left: auto;
+}
+
+.page-get-booking .book {
+  display: block;
+  width: 370px;
+  height: 70px;
+  margin: 0 auto;
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 70px;
+  letter-spacing: -1px;
+  text-transform: uppercase;
+  color: $color-SolidWhite;
+  background: $color-RedOrange;
+}
+
+.page-get-booking .more-questions {
+  position: absolute;
+  bottom: 160px;
+  left: 50%;
+  margin-left: -115px;
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 26px;
+}
+
+.page-get-booking .final-logo-icon {
+  position: absolute;
+  bottom: 200px;
+  left: 50%;
+  width: 150px;
+  transform: translateX(-50%);
+}
+
+.page-final .faq-link:hover {
+  opacity: 1;
+  color: $color-Affair;
+}
+
+.page-final .faq-link {
+  position: absolute;
+  bottom: 160px;
+  bottom: 35%;
+  margin-left: -115px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #888;
 }

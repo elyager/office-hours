@@ -1,7 +1,22 @@
 .page-new-look {
+  color: $color-SolidWhite;
   background-color: $color-Shark;
 }
 
 .page-new-look .next path {
   fill: $color-Shark;
+}
+
+.look {
+  position: relative;
+  top: 10%;
+  left: 0;
+  overflow: hidden;
+  max-width: 1180px;
+  height: 55%;
+  max-height: 360px;
+}
+
+.look img {
+  width: 80%;
 }

@@ -26,7 +26,7 @@ body, html {
   font-family: "Gotham 7r", "Gotham A", "Gotham B", Arial, sans-serif;
   font-size: 20px;
   line-height: 1.5;
-  background-color: red;
+  background-color: $color-Emperor;
 }
 
 .page {
@@ -38,15 +38,17 @@ body, html {
 
 .page-content {
   position: relative;
-  width: 90%;
   max-width: 1180px;
+  height: 100%;
   margin: 0 auto;
+  padding: 50px;
   text-align: center;
 }
 
 .page-content-title {
   font-size: 48px;
   font-weight: 500;
+  line-height: 1;
   letter-spacing: -2px;
 }
 
@@ -59,7 +61,7 @@ body, html {
 .page-content-text {
   margin-top: 20px;
   margin-bottom: 30px;
-  padding: 0 40px;
+  padding: 0 100px;
   font-size: 22px;
   font-weight: lighter;
   letter-spacing: -1px;
@@ -72,6 +74,7 @@ body, html {
 }
 
 .page-content-text-small {
+  margin-top: 20px;
   font-size: 13px;
   font-weight: 400;
 }

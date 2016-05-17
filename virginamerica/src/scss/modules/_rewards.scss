@@ -1,7 +1,24 @@
 .page-rewards {
+  color: $color-SolidWhite;
   background-color: $color-Affair;
 }
 
 .page-rewards .next path {
   fill: $color-Affair;
+}
+
+.display-lap {
+  position: relative;
+}
+
+.display-lap img {
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+.display-lap h3 {
+  position: absolute;
+  top: 0;
+  left: 0;
 }

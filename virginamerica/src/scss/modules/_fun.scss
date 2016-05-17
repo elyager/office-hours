@@ -17,7 +17,7 @@
     }
   }
 
-  #slide-1, #slide-2, #slide-3, #slide-4 {
+  .slide {
     position: absolute;
     top: 5%;
     left: 11.8%;
@@ -31,6 +31,7 @@
     }
   }
 }
+
 
 .page-fun-tasks .next path {
   fill: $color-EasternBlue;

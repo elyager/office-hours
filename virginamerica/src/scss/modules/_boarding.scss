@@ -5,3 +5,42 @@
 .page-boarding .next path {
   fill: $color-Gallery;
 }
+
+.boarding-pass {
+  position: relative;
+  display: flex;
+  margin-top: 50px;
+  vertical-align: middle;
+
+  align-items: center;
+}
+
+.vine-container {
+  display: inline-block;
+  width: 410px;
+  height: 410px;
+  margin-left: 100px;
+}
+
+.vine {
+  width: 100%;
+  height: 100%;
+}
+
+.arrow {
+  position: relative;
+  z-index: 1;
+  display: inline-block;
+  margin-left: 40px;
+}
+
+.arrow img {
+  width: 41px;
+}
+
+.hand {
+  position: absolute;
+  top: 0;
+  right: 0;
+  display: inline-block;
+}

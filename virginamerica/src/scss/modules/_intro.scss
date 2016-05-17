@@ -8,16 +8,16 @@
 }
 
 .page-intro-img {
-  display: block;
-  width: 60%;
+  width: 100%;
   max-width: 890px;
   margin: 0 auto;
   margin-top: 60px;
 }
 
 .page-intro-text {
-  margin-top: 55px;
+  margin-top: 20px;
   margin-bottom: 30px;
+  padding: 0 100px;
   letter-spacing: -.5px;
   color: $color-SolidWhite;
 }
