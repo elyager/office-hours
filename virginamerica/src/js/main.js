@@ -13,6 +13,13 @@
      afterMove: animate
   });
 
+  $('.bxslider').bxSlider({
+    mode: 'fade',
+    pager: false,
+    controls: false,
+    auto: true
+  });
+
   $.get('../assets/swiffy/coverAnimation.html', function(data) {
     $('#animation-container').html(data);
   });

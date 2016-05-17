@@ -9,13 +9,14 @@ html(lang="en")
     link(rel="stylesheet", href="./components/animate.min.css")
     link(rel="stylesheet", href="./assets/font-awesome.min.css")
     link(rel="stylesheet", href="./css/style.min.css")
+    link(rel="stylesheet", href="./jquery.bxslider.min.css")
   body
     #main-container
       section#cover.cover
         header.cover-header
           .cover-logo
             a(href="http://www.virginamerica.com")
-              img(src="assets/img/vx-logo.svg", alt="virgin-logo")
+              img(src="./assets/img/vx-logo.svg", alt="virgin-logo")
           aside.cover-share
             a(href="https://www.facebook.com/sharer/sharer.php?u=http://www.virginamerica.com" target="_blank" class="icon-facebook-squared")
             a(href="https://twitter.com/intent/tweet?source=webclient&text=Check+out+%40VirginAmerica%27s+new+fly+website%3A+http%3A%2F%2Fwww.virginamerica.com+%23VXnewlook" target="_blank" class="icon-twitter")
@@ -29,7 +30,7 @@ html(lang="en")
               path(fill-rule="evenodd", d='M0,132 L0,58.895706 C0,26.3685055 26.4152,0 59,0 C91.5848,0 118,26.3685055 118,58.895706 L118,132 L0,132 L0,132 L0,132 Z M47.691667,23.0674847 L59,32.8834356 L59.491667,32.8834356 L69.816667,22.5766871 L76.7,29.4478528 L59.491667,46.6257669 L58.508333,46.6257669 L41.3,29.4478528 L47.691667,23.0674847 L47.691667,23.0674847 L47.691667,23.0674847 Z')
           .page-content
             h2.page-content-title Welcome to virginamerica.com
-            img(class="page-intro-img" src="assets/img/page2/laptop.png", alt="laptop")
+            img(class="page-intro-img" src="./assets/img/page2/laptop.png", alt="laptop")
             p(class="page-intro-text") We revamped our storefront to make for a faster, smoother and more intuitive booking experience – whether guests are on a laptop, tablet or smartphone.
       section#howto
         .page.page-howto
@@ -40,12 +41,14 @@ html(lang="en")
             h2.page-content-title How it works
             .page-howto-content
               .left-column
-                h4.page-content-subtitle Full screen booking makes it <strong>easier</strong>
-                img(src="assets/img/page3/illustration-homepages.svg")
+                h4.page-content-subtitle Full screen booking makes it
+                  strong easier
+                img(src="./assets/img/page3/illustration-homepages.svg")
                 p.page-content-text-small-alt Filling your entire screen lets you see it all in one shot. And single scroll booking makes life simple. Change your mind about something? No problem, just scroll back up.
               .right-column
-                h4.page-content-subtitle One decision at a time makes it <strong>faster</strong>
-                img(src="assets/img/page3/illustration-avatar-cog.svg")
+                h4.page-content-subtitle One decision at a time makes it 
+                  strong faster
+                img(src="./assets/img/page3/illustration-avatar-cog.svg")
                 p.page-content-text-small-alt Multi-tasking is great. But when you’re booking a last minute business trip or planning your next epic vacation, details are key. So, our new simple design lets you focus on one step of the booking per page.
       section#booking
         .page.page-booking
@@ -53,9 +56,11 @@ html(lang="en")
             svg.next(width="118px" height="132px" viewBox="0 0 118 132", version="1.1", xmlns="http://www.w3.org/2000/svg", xmlns:xlink="http://www.w3.org/1999/xlink")
               path(fill-rule="evenodd", d='M0,132 L0,58.895706 C0,26.3685055 26.4152,0 59,0 C91.5848,0 118,26.3685055 118,58.895706 L118,132 L0,132 L0,132 L0,132 Z M47.691667,23.0674847 L59,32.8834356 L59.491667,32.8834356 L69.816667,22.5766871 L76.7,29.4478528 L59.491667,46.6257669 L58.508333,46.6257669 L41.3,29.4478528 L47.691667,23.0674847 L47.691667,23.0674847 L47.691667,23.0674847 Z')
           .page-content
-            h2.page-content-title Booking that books
-            h3.page-content-text Booking flights just got simpler and a cagillion times faster.
-            img.hidden(id="laptop-image" class="page-booking-img" src="assets/img/page2/laptop.png", alt="laptop")
+            h2.page-content-title 
+              | Booking that books
+            h3.page-content-text 
+              | Booking flights just got simpler and a cagillion times faster.
+            img.hidden(id="laptop-image" class="page-booking-img" src="./assets/img/page2/laptop.png", alt="laptop")
       section#multiplatform
         .page.page-multiplatform
           .next-wrapper
@@ -64,9 +69,9 @@ html(lang="en")
           .page-content
             h2.page-content-title Built for wherever you are
             #devices.hidden.page-multiplatform-images
-              img(class="page-multiplatform-desktop" src="assets/img/page4/devices-desktop.png", alt="desktop")
-              img(class="page-multiplatform-tablet" src="assets/img/page4/devices-tablet.png", alt="tablet")
-              img(class="page-multiplatform-phone" src="assets/img/page4/devices-phone.png", alt="phone")
+              img(class="page-multiplatform-desktop" src="./assets/img/page4/devices-desktop.png", alt="desktop")
+              img(class="page-multiplatform-tablet" src="./assets/img/page4/devices-tablet.png", alt="tablet")
+              img(class="page-multiplatform-phone" src="./assets/img/page4/devices-phone.png", alt="phone")
             p.page-content-text--alternative Are you a laptop surfer? Mobile maven? Tableteer? No matter how you’re connected our site is responsive, which means it’ll fit any and every screen you use.
       section#fun-tasks
         .page.page-fun-tasks
@@ -76,16 +81,25 @@ html(lang="en")
           .page-content
             h2.page-content-title Every task made fun-erer
             p.page-content-text--alternative-large We make getting there fun. Why shouldn’t booking be fun too? With playful avatars, a sleek simple design, mood-lit inspired colors and a cheeky sense of humor, we’re the life of the airline industry website party.
-            .image-laptop
-              img(src="assets/img/page5/seat-selector.png", alt="laptop")
-              .slide.hidden
-                img(src="assets/img/page5/seat-selection-1.jpg", alt="seat-selector-1")
-              .slide.hidden
-                img(src="assets/img/page5/seat-selection-2.jpg", alt="seat-selector-2")
-              .slide 
-                img(src="assets/img/page5/seat-selection-3.jpg", alt="seat-selector-3")
-              .slide 
-                img(src="assets/img/page5/seat-selection-4.jpg", alt="seat-selector-4")
+            //- img.image-laptop(src="./assets/img/page5/seat-selector.png", alt="laptop")
+            ul.bxslider
+              li
+                img(src="./assets/img/page5/seat-selection-1.jpg", alt="seat-selector-1")
+              li
+                img(src="./assets/img/page5/seat-selection-2.jpg", alt="seat-selector-2")
+              li
+                img(src="./assets/img/page5/seat-selection-3.jpg", alt="seat-selector-3")
+              li
+                img(src="./assets/img/page5/seat-selection-4.jpg", alt="seat-selector-4")
+            //- ul.image-laptop.bxslider
+            //-   li.slide
+            //-     img(src="./assets/img/page5/seat-selection-1.jpg", alt="seat-selector-1")
+            //-   li.slide
+            //-     img(src="./assets/img/page5/seat-selection-2.jpg", alt="seat-selector-2")
+            //-   li.slide
+            //-     img(src="./assets/img/page5/seat-selection-3.jpg", alt="seat-selector-3")
+            //-   li.slide
+            //-     img(src="./assets/img/page5/seat-selection-4.jpg", alt="seat-selector-4")
       section#checkin
         .page.page-checkin
           .next-wrapper
@@ -182,4 +196,5 @@ html(lang="en")
                 img.final-logo-icon(src='../assets/img/vx-logo.svg')
     script(src="./components/jquery.js")
     script(src="./components/jquery.onepage-scroll.js")
+    script(src="./components/jquery.bxslider.min.js")
     script(src="./js/main.min.js")
