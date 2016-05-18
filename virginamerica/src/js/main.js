@@ -17,7 +17,9 @@
     mode: 'fade',
     pager: false,
     controls: false,
-    auto: true
+    pause: 1500,
+    auto: true,
+    wrapperClass: 'slide'
   });
 
   $.get('../assets/swiffy/coverAnimation.html', function(data) {
