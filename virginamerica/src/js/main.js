@@ -2,6 +2,7 @@
   var $laptopImage = $('#laptop-image');
   var $devices = $('#devices');
   var $checkinOverlay = $('#checkin-overlay');
+  var $boardingPassHand = $('#boardingpass-hand');
 
   $('#main-container').onepage_scroll({
      sectionContainer: 'section',
@@ -43,6 +44,9 @@
       case 7:
           $checkinOverlay.removeClass('hidden').addClass('animated fadeInUp');
         break;
+      case 8:
+          $boardingPassHand.removeClass('hidden').addClass('animated fadeInUp');
+        break;
     }
   }
 
@@ -56,6 +60,9 @@
         break;
       case 7:
           $checkinOverlay.removeClass('animated fadeInUp').addClass('hidden');
+        break;
+      case 8:
+          $boardingPassHand.removeClass('animated fadeInUp').addClass('hidden');
         break;
     }
   }
