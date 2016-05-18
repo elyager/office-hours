@@ -3,6 +3,26 @@
   var $devices = $('#devices');
   var $checkinOverlay = $('#checkin-overlay');
   var $boardingPassHand = $('#boardingpass-hand');
+  var $lookSlider = $('.look-slider');
+  var $seatsSlider = $('.seats-slider');
+
+  var seatsSliderlOptions = {
+    mode: 'fade',
+    pager: false,
+    controls: false,
+    pause: 1500,
+    auto: true,
+    wrapperClass: 'slide'
+  };
+
+  var lookSliderOptions = {
+    mode: 'fade',
+    pager: false,
+    controls: false,
+    pause: 1500,
+    auto: true,
+    wrapperClass: 'look-slide'
+  };
 
   $('#main-container').onepage_scroll({
      sectionContainer: 'section',
@@ -12,15 +32,6 @@
      updateURL: false,
      beforeMove: turnOffAnimations,
      afterMove: animate
-  });
-
-  $('.bxslider').bxSlider({
-    mode: 'fade',
-    pager: false,
-    controls: false,
-    pause: 1500,
-    auto: true,
-    wrapperClass: 'slide'
   });
 
   $.get('../assets/swiffy/coverAnimation.html', function(data) {
@@ -57,12 +68,16 @@
         break;
       case 5:
           $devices.removeClass('animated  bounceInLeft').addClass('hidden');
+          $seatsSlider.bxSlider(seatsSliderlOptions);
         break;
       case 7:
           $checkinOverlay.removeClass('animated fadeInUp').addClass('hidden');
         break;
       case 8:
           $boardingPassHand.removeClass('animated fadeInUp').addClass('hidden');
+        break;
+      case 9:
+          $lookSlider.bxSlider(lookSliderOptions);
         break;
     }
   }

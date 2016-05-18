@@ -8,15 +8,14 @@
 }
 
 .look {
-  position: relative;
-  top: 10%;
-  left: 0;
-  overflow: hidden;
-  max-width: 1180px;
-  height: 55%;
-  max-height: 360px;
+  margin-top: 150px;
 }
 
-.look img {
+.look-slide {
   width: 80%;
+}
+
+.look-slide img {
+  width: 100%;
+  max-width: 800px;
 }
