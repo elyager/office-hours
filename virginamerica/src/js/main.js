@@ -3,8 +3,32 @@
   var $devices = $('#devices');
   var $checkinOverlay = $('#checkin-overlay');
   var $boardingPassHand = $('#boardingpass-hand');
-  var $lookSlider = $('.look-slider');
-  var $seatsSlider = $('.seats-slider');
+  var $lookSlider = $('#look-slider');
+  var $seatsSlider = $('#seats-slider');
+  var $iPadSlider = $('#display-ipad');
+  var $rewards = $('#rewards');
+
+  var ipadOptions = {
+    mode: 'fade',
+    pager: false,
+    controls: false,
+    pause: 1500,
+    auto: true,
+    wrapperClass: 'ipad',
+    onSlideBefore: function($slideElement, oldIndex, newIndex) {
+      switch (newIndex) {
+        case 0:
+          $rewards.removeClass('elevate-gold').addClass('elevate-red');
+          break;
+        case 1:
+          $rewards.removeClass('elevate-red').addClass('elevate-silver');
+          break;
+        case 2:
+          $rewards.removeClass('elevate-silver').addClass('elevate-gold');
+          break;
+      }
+    }
+  };
 
   var seatsSliderlOptions = {
     mode: 'fade',
@@ -12,7 +36,7 @@
     controls: false,
     pause: 1500,
     auto: true,
-    wrapperClass: 'slide'
+    wrapperClass: 'slide',
   };
 
   var lookSliderOptions = {
@@ -75,6 +99,7 @@
         break;
       case 8:
           $boardingPassHand.removeClass('animated fadeInUp').addClass('hidden');
+          $iPadSlider.bxSlider(ipadOptions);
         break;
       case 9:
           $lookSlider.bxSlider(lookSliderOptions);

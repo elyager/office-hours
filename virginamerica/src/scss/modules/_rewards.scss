@@ -1,24 +1,54 @@
 .page-rewards {
   color: $color-SolidWhite;
-  background-color: $color-Affair;
+  background-image: linear-gradient($color-Affair, $color-RedViolet, rgba(255,255,255,0) 40%);
 }
 
 .page-rewards .next path {
   fill: $color-Affair;
 }
 
-.display-lap {
-  position: relative;
+.display-ipad img {
+  max-height: 470px;
 }
 
-.display-lap img {
+
+.display-ipad  h3 {
   position: absolute;
-  top: 0;
-  left: 0;
+  top: 50%;
+  float: left;
+  margin-top: -36px;
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 1;
+  text-align: left;
+  letter-spacing: 0;
+  text-transform: uppercase;
 }
 
-.display-lap h3 {
-  position: absolute;
-  top: 0;
-  left: 0;
+.display-ipad h3 strong {
+  display: block;
+  font-size: 67px;
+  font-weight: 100;
+  line-height: 1;
+  text-indent: -5px;
+  letter-spacing: -3px;
+}
+
+
+.elevate-red {
+  transition: all .5s ease-out;
+  background-color: $color-RedOrange;
+  background-image: linear-gradient($color-Affair, $color-RedViolet, rgba(255,255,255,0) 40%);
+}
+
+.elevate-silver {
+  transition: all .5s ease-out;
+  background-color: $color-Alto;
+  background-image: linear-gradient($color-Affair, $color-RedViolet, rgba(255,255,255,0) 40%);
+}
+
+.elevate-gold {
+  transition: all .5s ease-out;
+  background-color: $color-Anzac;
+  background-image: linear-gradient($color-Affair, $color-RedViolet, rgba(255,255,255,0) 40%);
 }

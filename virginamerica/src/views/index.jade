@@ -41,7 +41,8 @@ html(lang="en")
             h2.page-content-title How it works
             .page-howto-content
               .left-column
-                h4.page-content-subtitle Full screen booking makes it
+                h4.page-content-subtitle 
+                  | Full screen booking makes it 
                   strong easier
                 img(src="./assets/img/page3/illustration-homepages.svg")
                 p.page-content-text-small-alt Filling your entire screen lets you see it all in one shot. And single scroll booking makes life simple. Change your mind about something? No problem, just scroll back up.
@@ -83,7 +84,7 @@ html(lang="en")
             p.page-content-text--alternative-large We make getting there fun. Why shouldn’t booking be fun too? With playful avatars, a sleek simple design, mood-lit inspired colors and a cheeky sense of humor, we’re the life of the airline industry website party.
             .image-laptop
               img(src="./assets/img/page5/seat-selector.png", alt="image-laptop")
-              ul.seats-slider
+              ul#seats-slider
                 li
                   img(src="./assets/img/page5/seat-selection-1.jpg", alt="seat-selector-1")
                 li
@@ -124,7 +125,7 @@ html(lang="en")
                 img(src="../assets/img/page7/arrow.png", alt="arrow")
               #boardingpass-hand.hand.hidden
                 img.hand-size(src='../assets/img/page7/boarding-pass-2.jpg')
-      section#rewards
+      section#rewards.elevate-red
         .page.page-rewards
           .next-wrapper
             svg.next(width="118px" height="132px" viewBox="0 0 118 132", version="1.1", xmlns="http://www.w3.org/2000/svg", xmlns:xlink="http://www.w3.org/1999/xlink")
@@ -134,19 +135,19 @@ html(lang="en")
               | A rewards program that keeps getting sweeter
             p.page-content-text
               | Take control of tracking all of your Elevate points. From booking flights to deals with our partners, you can see it all.
-            .display-lap
-              #iPad-1
-                img.no-width(src='../assets/img/page8/elevate-red.png', alt='red')
+            ul#display-ipad.display-ipad
+              li
+                img(src='../assets/img/page8/elevate-red.png', alt='red')
                 h3
                   | Elevate
                   strong red
-              #iPad-2
-                img.no-width(src='../assets/img/page8/elevate-silver.png', alt='silver')
+              li
+                img(src='../assets/img/page8/elevate-silver.png', alt='silver')
                 h3
                   | Elevate
                   strong Silver
-              #iPad-3
-                img.no-width(src='../assets/img/page8/elevate-gold.png', alt='gold')
+              li
+                img(src='../assets/img/page8/elevate-gold.png', alt='gold')
                 h3
                   | Elevate
                   strong gold
@@ -161,7 +162,7 @@ html(lang="en")
             p.page-content-text
               | We’ve turned in our entire wardrobe for something new and fresh. With new sleek icons, modern imagery, and playful avatars you’ll hardly recognize us.
             .look
-              ul.look-slider
+              ul#look-slider
                 li
                   img.content-new-logo(src='../assets/img/page9/vx-new-logo.svg', alt='logo')
                 li
